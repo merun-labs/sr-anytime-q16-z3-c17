@@ -5,6 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 [![Paper: CC BY 4.0](https://img.shields.io/badge/Papers-CC%20BY%204.0-lightgrey.svg)](paper/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--8291--4263-A6CE39.svg)](https://orcid.org/0009-0009-8291-4263)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25451746.svg)](https://doi.org/10.5281/zenodo.25451746)
 
 Companion zero-dependency ISO C17 + Python/Z3 artifact for **ZND-26**:
 - English Preprint (`CC BY 4.0`): [ZND-26_ZeroFP_Q16_Shiryaev_Roberts_Z3_EN.pdf](paper/ZND-26_ZeroFP_Q16_Shiryaev_Roberts_Z3_EN.pdf)
