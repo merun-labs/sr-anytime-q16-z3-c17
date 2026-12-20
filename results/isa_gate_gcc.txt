@@ -1,0 +1,7 @@
+=== ISA GATE v1.2 AUDIT: sr_q16_tu_gcc.asm ===
+Function                       |  Ins | Bytes | FP | FMA | DIV | CHK | ABI | EVEX | Gate
+sr_q16_step_api                |   35 |   121 |  0 |   0 |   0 |   0 |   0 |    0 | PASS
+sr_q16_gauss_llr_api           |   25 |    89 |  0 |   0 |   0 |   0 |   0 |    0 | PASS
+sr_q16_detect_stream_api       |   69 |   237 |  0 |   0 |   0 |   0 |   0 |    0 | PASS
+sr_q16_batch_api               |   79 |   262 |  0 |   0 |   0 |   0 |   0 |    0 | PASS
+ISA_GATE_SUMMARY file=sr_q16_tu_gcc.asm funcs=4 pass=4 block=0 elapsed_ms=8.22

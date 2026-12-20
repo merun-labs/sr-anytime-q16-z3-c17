@@ -1,0 +1,7 @@
+uname: Linux 7.0.0-48-generic x86_64 GNU/Linux
+cpu_model: Intel(R) Core(TM) Ultra 9 275HX
+cpu_cores: 24
+gcc_version: gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+loadavg_before: 1.17 1.39 1.59 3/1598 3087732
+governor: powersave
+loadavg_after: 1.17 1.39 1.59 3/1594 3087751

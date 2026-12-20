@@ -1,0 +1,29 @@
+ZND-26 SR-Q16 BENCH v1.0 | pinned_core=2 | LUT_bytes=1538
+UNIT_TESTS: PASS | psi(0)=45425 | sat_hi=1073741824 | sat_lo=-1073741824 | traj_2000_over=0 | traj_max_under=3.404391e-04 nats
+PURE_INT_PARITY_100K: alarms=86 | final_L=71928 | PURE_Q16_FNV64=0x9a227b3c8fef43a0
+
+=== LAYER 2: MONTE CARLO ANYTIME-VALID STUDY (trials=5000, T=200, nu=50, A=4000, T/A=5.00%, logA_q16=543559, z_crit=1.6449 one-sided alpha=0.05) ===
+Scenario    | Peek-Z Det(%)  | CUSUM-FP64 Det/Post/ADD | SR-FP64 Det/Post/ADD  | SR-Q16 Det/Post/ADD   | Q16==FP64 tau (e,maxD) | Q16_FNV64
+------------+----------------+-------------------------+-----------------------+-----------------------+------------------------+------------------
+H0 (mu=0.0) |  34.66% (1733) |   0.88% /   44 /  0.00  |   2.52% /  126 /  0.00 |   2.52% /  126 /  0.00 | 100.00% (e=0,d=0)    | 0xee535d1efa52b5de
+  [raw_counts H0 (mu=0.0)] fa(t<=200): PeekZ=1733 CUSUM=44 SR-FP64=126 SR-Q16=126 | exact_tau=5000/5000
+H1 (mu=+0.5) | 100.00% (5000) |  85.00% / 4241 / 63.02  |  94.74% / 4716 / 52.43 |  94.74% / 4716 / 52.44 |  99.98% (e=0,d=41)    | 0x5b244ca882f49c0f
+  [raw_counts H1 (mu=+0.5)] pre_fa(t<=50): CUSUM=9 SR-FP64=21 SR-Q16=21 | post_det(t>50): CUSUM=4241 SR-FP64=4716 SR-Q16=4716 | exact_tau=4999/5000
+H1 (mu=+1.0) | 100.00% (5000) | 100.00% / 4993 / 16.21  | 100.00% / 4976 / 13.51 | 100.00% / 4976 / 13.51 |  99.98% (e=0,d=1)    | 0xfa1e6c26729b9bbd
+  [raw_counts H1 (mu=+1.0)] pre_fa(t<=50): CUSUM=7 SR-FP64=24 SR-Q16=24 | post_det(t>50): CUSUM=4993 SR-FP64=4976 SR-Q16=4976 | exact_tau=4999/5000
+H1 (mu=+1.5) | 100.00% (5000) | 100.00% / 4994 /  8.57  | 100.00% / 4972 /  7.40 | 100.00% / 4972 /  7.40 |  99.98% (e=0,d=1)    | 0xe548cc0c7d036148
+  [raw_counts H1 (mu=+1.5)] pre_fa(t<=50): CUSUM=6 SR-FP64=28 SR-Q16=28 | post_det(t>50): CUSUM=4994 SR-FP64=4972 SR-Q16=4972 | exact_tau=4999/5000
+H1 (mu=+2.0) | 100.00% (5000) | 100.00% / 4994 /  5.84  | 100.00% / 4970 /  5.15 | 100.00% / 4970 /  5.15 | 100.00% (e=0,d=0)    | 0x2dad7beef9a04cc9
+  [raw_counts H1 (mu=+2.0)] pre_fa(t<=50): CUSUM=6 SR-FP64=30 SR-Q16=30 | post_det(t>50): CUSUM=4994 SR-FP64=4970 SR-Q16=4970 | exact_tau=5000/5000
+
+=== LAYER 3: REAL HARDWARE CI STREAM (T=120, inject=+2.0% at t=61, A=2400, logA=7.783, mean_c=+0.00227, sigma0=0.00558, mu0=2.69) ===
+  HW_NULL_STREAM (+0.0%) : tau_Q16=0 tau_FP64=0 (expected 0 = no false alarm) | max_L_Q16=7.738 | final_L_Q16=-4.902
+  HW_REGR_STREAM (+2.0%) : tau_Q16=10 (delay=-1 steps) | tau_FP64=10 (delay=-1 steps) | match=EXACT
+
+=== LAYER 4: ABBA PERFORMANCE BENCHMARK (N=65536 steps, r=15, Core 2) ===
+  PARITY_BATCH : alarms_FP64=56 alarms_Q16=56 | end_L_FP64=1.607107 end_L_Q16=1.606995 | abs_diff=1.123681e-04 nats
+  FP64_LIBM    : median=1399.56 us (21.36 ns/step | 46.8 M steps/s)
+  Q16_ZERO_FP  : median=279.06 us (4.26 ns/step | 234.8 M steps/s)
+  ABBA_SPEEDUP : 5.031x [4.994, 5.043] | rIQR=1.02% [PASS] | Wilcoxon_p=6.10e-05 | Cliff_d=+1.00
+
+SINK=0x1d41f361cab0d721

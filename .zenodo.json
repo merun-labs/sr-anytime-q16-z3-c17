@@ -1,0 +1,26 @@
+{
+  "title": "sr-anytime-q16-z3-c17: Zero-FP Fixed-Point (Q16.16) Shiryaev-Roberts Sequential Change-Point Detection with Z3 Proofs (ZND-26)",
+  "description": "Reproducible ISO C17 + Python/Z3 artifact accompanying ZND-26 ('Zero-FP Fixed-Point (Q16.16) Shiryaev-Roberts Sequential Change-Point Detection with Z3 Safety Proofs'). Implements a header-only Zero-FP log-domain Shiryaev-Roberts change-point detector backed by a 1,538 B conservative lookup table and ceiling-subtraction interpolation exhaustively audited across all 786,433 Q16.16 inputs (0 overestimations, max underestimation 2.8248 LSB, 1-Lipschitz) and five Z3 5.5.0 SMT proofs (1 SAT naive int32 wraparound witness + 4 UNSAT safety, monotonicity, LUT interpolation, and portable floor-division theorems). Audited via ISA Gate v1.2 on both MSVC 19.50 (9/9 PASS) and GCC 15.2.0 (4/4 PASS, 0 FP/FMA/DIV/CHK/EVEX), verified across 25,000 Monte Carlo streams (2.52% H0 FAR vs. 34.66% Peeking-Z, 0/25,000 earlier alarms) with bit-identical cross-OS hashes, achieving 5.125x (AMD Zen 2, 160.0 M steps/s, rIQR=1.36%) and 5.031x (Intel Arrow Lake, 234.8 M steps/s, rIQR=1.02%) ABBA speedups over FP64 libm.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Morbeck, R.",
+      "affiliation": "Merun Labs, Brasília, DF, Brazil",
+      "orcid": "0009-0009-8291-4263"
+    }
+  ],
+  "keywords": [
+    "Shiryaev-Roberts",
+    "anytime-valid inference",
+    "sequential change-point detection",
+    "fixed-point Q16.16",
+    "Z3 SMT",
+    "zero-FP",
+    "ISO C17",
+    "CI regression monitoring"
+  ],
+  "language": "eng",
+  "version": "1.0.0"
+}

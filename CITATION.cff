@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this artifact or methodology, please cite it as below."
+title: "sr-anytime-q16-z3-c17: Zero-FP Fixed-Point (Q16.16) Shiryaev-Roberts Sequential Change-Point Detection with Z3 Proofs (ZND-26)"
+version: "1.0.0"
+date-released: "2026-12-20"
+license: MIT
+repository-code: "https://github.com/merun-labs/sr-anytime-q16-z3-c17"
+authors:
+  - family-names: "Morbeck"
+    given-names: "R."
+    affiliation: "Merun Labs, Brasília, DF, Brazil"
+    orcid: "https://orcid.org/0009-0009-8291-4263"
+keywords:
+  - Shiryaev-Roberts
+  - anytime-valid inference
+  - sequential change-point detection
+  - fixed-point Q16.16
+  - Z3 SMT
+  - zero-FP
+  - ISO C17
+  - CI regression monitoring

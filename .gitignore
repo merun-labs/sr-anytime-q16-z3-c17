@@ -1,0 +1,12 @@
+*.exe
+*.obj
+*.o
+*.out
+*.aux
+*.log
+sr_bench
+sr_bench_msvc.asm
+sr_bench_gcc.asm
+sr_q16_tu_msvc.asm
+sr_q16_tu_gcc.asm
+__pycache__/
